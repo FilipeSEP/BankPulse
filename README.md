@@ -3,7 +3,7 @@
 Dados 100% sintéticos. Sem backend, ML, ETL ou banco de dados.
 
 ## Executar
-    npm install
+    npm ci
     npm run dev
 
 ## Estrutura
@@ -15,3 +15,12 @@ Dados 100% sintéticos. Sem backend, ML, ETL ou banco de dados.
 
 ## Status
 Etapa 1: identidade, navegação, tema, Visão geral. Demais páginas: placeholders (próximas etapas).
+
+## GitHub Pages
+
+Em Settings → Pages → Build and deployment, selecione GitHub Actions como fonte.
+O workflow publica a pasta dist após um push na main e também pode ser executado manualmente.
+
+Para testar o build, execute npm run build e npm run preview.
+Abra http://localhost:4173/-BankPulse/ no navegador.
+As rotas internas usam #, como /-BankPulse/#/reclamacoes, para abrir e recarregar diretamente no GitHub Pages.
