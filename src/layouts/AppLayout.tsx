@@ -43,7 +43,7 @@ export default function AppLayout() {
         </nav>
         <div className="nav space-y-1 border-t p-3" style={{ borderColor: 'var(--border)' }}>
           <a href="#" onClick={e => { e.preventDefault(); setDark(!dark) }} role="button" title="Alternar tema">{dark ? <Sun size={17} /> : <Moon size={17} />}{!collapsed && <span>{dark ? 'Tema claro' : 'Tema escuro'}</span>}</a>
-          <a href="https://filipesep.github.io/portfolio/" target="_blank" rel="noreferrer" title="Desenvolvedor"><User size={17} />{!collapsed && <span>Filipe Gabriel Viana</span>}</a>
+          <a href="https://filipesep.github.io/portfolio/" target="_blank" rel="noreferrer" title="Desenvolvedor"><User size={17} />{!collapsed && <span>Filipe Viana</span>}</a>
           <a href="#" onClick={e => e.preventDefault()} title="Repositório (em breve)"><Github size={17} />{!collapsed && <span>Repositório (em breve)</span>}</a>
           {!collapsed && <p className="muted px-2 pt-1 text-[11px]">Versão demonstrativa 0.1</p>}
         </div>
