@@ -31,7 +31,7 @@ export default function AppLayout() {
           {mobileMenuOpen ? <X size={22} /> : <Menu size={22} />}
         </button>
       </header>
-      <aside id="app-sidebar" className={`${mobileMenuOpen ? 'flex' : 'hidden'} shrink-0 flex-col border-b md:sticky md:top-0 md:flex md:h-dvh md:border-r md:border-b-0 md:transition-[width] md:duration-200 ${collapsed ? 'md:w-[68px]' : 'md:w-64'}`} style={{ background: 'var(--surface)', borderColor: 'var(--border)' }}>
+      <aside id="app-sidebar" className={`${mobileMenuOpen ? 'flex' : 'hidden'} shrink-0 flex-col border-b md:sticky md:top-0 md:flex md:h-dvh md:border-r md:border-b-0 md:transition-[width] md:duration-200 ${collapsed ? 'md:w-[68px]' : 'md:w-72'}`} style={{ background: 'var(--surface)', borderColor: 'var(--border)' }}>
         <div className="hidden h-14 shrink-0 items-center justify-between px-4 md:flex">
           <div className="flex items-center gap-2 font-semibold">
             <span className="grid h-7 w-7 place-items-center rounded-lg text-white" style={{ background: 'var(--accent)' }}><Activity size={16} /></span>
@@ -40,7 +40,7 @@ export default function AppLayout() {
           {!collapsed && <button aria-label="Recolher menu" onClick={() => setCollapsed(true)} className="muted"><PanelLeft size={18} /></button>}
         </div>
         {collapsed && <button aria-label="Expandir menu" onClick={() => setCollapsed(false)} className="muted mx-auto mb-2 hidden md:block"><PanelLeft size={18} /></button>}
-        <nav className="nav flex-1 space-y-5 overflow-y-auto px-3 py-2">
+        <nav className="nav flex-1 space-y-3 overflow-y-auto px-3 py-2">
           {NAV.map(g => (
             <div key={g.title}>
               <p className={`muted mb-1 px-2 text-[11px] font-medium uppercase tracking-wider ${desktopLabel}`}>{g.title}</p>
