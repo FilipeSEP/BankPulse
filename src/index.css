@@ -10,3 +10,7 @@ body{margin:0;font-family:Inter,system-ui,sans-serif;background:var(--bg);color:
 .nav a:hover{background:var(--bg);color:var(--text)}
 .nav a.active{background:color-mix(in srgb,var(--accent) 10%,transparent);color:var(--accent);font-weight:500}
 :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+@media (width < 48rem){
+  .field{min-height:44px;font-size:16px}
+  .nav a{min-height:44px}
+}

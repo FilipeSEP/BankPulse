@@ -22,5 +22,5 @@ Em Settings → Pages → Build and deployment, selecione GitHub Actions como fo
 O workflow publica a pasta dist após um push na main e também pode ser executado manualmente.
 
 Para testar o build, execute npm run build e npm run preview.
-Abra http://localhost:4173/-BankPulse/ no navegador.
-As rotas internas usam #, como /-BankPulse/#/reclamacoes, para abrir e recarregar diretamente no GitHub Pages.
+Abra http://localhost:4173/ no navegador.
+As rotas internas usam #, como /BankPulse/#/reclamacoes no GitHub Pages.
